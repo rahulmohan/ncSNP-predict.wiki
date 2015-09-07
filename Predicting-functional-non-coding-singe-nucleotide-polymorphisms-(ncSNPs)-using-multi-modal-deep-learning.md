@@ -4,3 +4,11 @@ Non-coding single nucleotide polymorphisms (ncSNPs) play an important role in ch
 
 # Problem Setup
 
+We look to incorporate various types of intra-genomic features into a single framework, to classify ncSNPs as functional or benign (i.e. multi-modal learning). Furthermore, we hope to bypass manual feature construction by utilizing deep learning, such that we can learn novel representations from raw genomic data. 
+
+### Datasets:
+
+Given that our task is binary classification (functional ncSNP or not), we constructed a positive and negative set. 
+Our positive set consisted of ncSNPs from the GWAS (Genome Wide Association Studies) catalog. 
+
+
