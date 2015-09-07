@@ -8,7 +8,7 @@ We look to incorporate various types of intra-genomic features into a single fra
 
 ### Datasets:
 -----
-Given that our task is binary classification (functional ncSNP or not), we had to construct a positive and negative set. Our positive set consisted of ncSNPs from the GWAS (Genome Wide Association Studies) catalog. The noncoding GWAS catalog consists of 15,399 total ncSNPs, each of which being highly statistically significant. Generally speaking, the noncoding GWAS catalog is the strongest set of regulatory variants available, only behind HGMD (Human Gene Mutation Database). Our negative set consisted of 15,300 randomly sampled ncSNPs from the 1000 genomes project. 
+Given that our task is binary classification (functional ncSNP or not), we had to construct a positive and negative set. Our positive set consisted of ncSNPs from the GWAS (Genome Wide Association Studies) catalog. The noncoding GWAS catalog consists of 15,399 total ncSNPs, each of which being highly statistically significant and associated with a particular disease. Generally speaking, the noncoding GWAS catalog is the strongest set of regulatory variants available, only behind HGMD (Human Gene Mutation Database). Our negative set consisted of 15,300 randomly sampled ncSNPs from the 1000 genomes project. 
 
 ### Features:
 -----
