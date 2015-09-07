@@ -21,7 +21,8 @@ The motivation for using DNA sequence is to investigate whether functional ncSNP
 
 Functional ncSNPs should be in regions with high chromatin accessibility. This is because a ncSNP has to be located in open chromatin in order to be important. We used DNaseI signal derived from ENCODE for each of the DNA sequences we extracted. There is a chromatin accessibility value for each base pair. While it is generally known that ncSNPs affect chromatin accessibility, another goal was to identify by how much the variation of chromatin accessibility was explained by functional ncSNPs. 
 
-#### Distance to Regulatory and Evolutionarily Important Sites 
+#### Proximity to Regulatory and Evolutionarily Important Sites 
+
 
 
 
